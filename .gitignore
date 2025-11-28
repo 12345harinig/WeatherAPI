@@ -1,1 +1,5 @@
 venv/\n__pycache__/
+.classpath
+.project
+.settings/
+target/
